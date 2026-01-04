@@ -1,0 +1,21 @@
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+
+# Sensitive files - DO NOT COMMIT REAL CREDENTIALS
+# config/database.php  # Uncomment if using real credentials

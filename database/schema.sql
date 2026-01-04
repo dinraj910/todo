@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS todo_db;
+USE todo_db;
+CREATE TABLE todos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    task VARCHAR(255) NOT NULL,
+    is_completed TINYINT(1) DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE USER 'todo_user'@'localhost' IDENTIFIED BY 'YourPassword123!';
+GRANT ALL PRIVILEGES ON todo_db.* TO 'todo_user'@'localhost';
+FLUSH PRIVILEGES;
